@@ -4,7 +4,7 @@ By default web apps only have access to resources running in their own domain. F
 
 Since Pliny don't rely on cookies, it does expose all endpoints to other web sites via CORS. This means web pages running in a browser can call your APIs just like any other client – as long as they provide the same credentials you require elsewhere, of course.
 
-More info:
+Further reading:
 
 - [CORS middleware in Pliny](https://github.com/interagent/pliny/blob/master/lib/pliny/middleware/cors.rb)
 - [Wikipedia](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
