@@ -7,6 +7,7 @@
 **Diving in**
 
 - [[CORS]]
+- [[Logging]]
 - [[Models]]
 - [[Mediators]]
 
