@@ -6,5 +6,5 @@ Since Pliny don't rely on cookies, it does expose all endpoints to other web sit
 
 More info:
 
-- [https://github.com/interagent/pliny/blob/master/lib/pliny/middleware/cors.rb](CORS middleware in Pliny)
+- [CORS middleware in Pliny](https://github.com/interagent/pliny/blob/master/lib/pliny/middleware/cors.rb)
 - [Wikipedia](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
