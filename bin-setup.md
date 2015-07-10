@@ -1,6 +1,6 @@
 Several open source projects (and companies) adopt the `bin/setup` standard to help developers onboard and ready to work faster. It's a single script that does everything needed to run the app and enable development on it.
 
-In Pliny this means:
+For Pliny apps this involves:
 
 - Installing dependencies with Bundler
 - Generating the `.env` file from a sample
