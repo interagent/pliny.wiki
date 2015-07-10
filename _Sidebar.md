@@ -6,6 +6,7 @@
 
 **Diving in**
 
+- [[bin/setup]]
 - [[CORS]]
 - [[Logging]]
 - [[Models]]
