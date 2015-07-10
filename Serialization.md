@@ -39,7 +39,12 @@ You can then update your endpoint to use it:
 post do
   todo = Todo.create(params)
   status 201
-  serializer = Serializers::TodoSerializer.new
   encode(serializer.serialize(todo))
 end
+
+def serializer
+  Serializers::TodoSerializer.new
+end
 ```
+
+Notice the serializer can be reused across actions.
