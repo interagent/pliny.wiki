@@ -1,7 +1,6 @@
 **Basics**
 
 - [[Why Pliny?]]
-- [[Setup]]
 - [[Getting started]]
 
 **Diving in**
