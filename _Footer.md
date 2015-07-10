@@ -1,1 +1,1 @@
-[[Home]] | [Pliny Readme](https://github.com/interagent/pliny#pliny)
+[[Home]] | [Repo Readme](https://github.com/interagent/pliny#pliny)
