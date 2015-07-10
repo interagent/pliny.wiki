@@ -2,7 +2,7 @@
 
 By default web apps only have access to resources running in their own domain. For obvious reasons: we don't want a web page in `evil.com` to make AJAX requests to `https://mail.google.com/mail` carrying the cookies you have for your Gmail account.
 
-But this is a problem only for apps relying on cookies for authentication. Since Pliny doesn't, it exposes all its endpoints to web pages in any domain via CORS, so they can consume your API just like any other client – as long as they provide the same credentials you require elsewhere, of course.
+But this is a problem only for apps relying on cookies for authentication. Since Pliny doesn't, it exposes all its endpoints to web pages in any domain so they can consume your API just like any other client.
 
 Further reading:
 
