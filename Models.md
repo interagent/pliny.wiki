@@ -1,4 +1,4 @@
-Pliny models are just like Rails', only using `[Sequel::Model](http://sequel.jeremyevans.net/rdoc/classes/Sequel/Model.html)` instead of `ActiveRecord`. Use them to wrap access to database.
+Pliny models are just like Rails', only using [`Sequel::Model`](http://sequel.jeremyevans.net/rdoc/classes/Sequel/Model.html) instead of `ActiveRecord`. Use them to wrap access to database.
 
 You should try keep models lean. Think of them as pure data objects: every single method in a model should only return data that came from the database or was generated from another static source. They should not manipulate data, interact with other models, make API requests, etc.
 
