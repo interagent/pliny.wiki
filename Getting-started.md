@@ -6,26 +6,26 @@ Before using Pliny you'll need to be familiar (and have available):
 
 Pliny is distributed as a gem. Install it like:
 
-```bash
+```
 $ gem install pliny
 ```
 
 Then initialize your new app:
 
-```bash
+```
 $ pliny-new myapi
 ```
 
 Next up run the [[bin/setup]] script to install dependencies, create databases, etc:
 
-```bash
+```
 $ cd myapi
 $ bin/setup
 ```
 
 You can confirm your environment is setup by running tests:
 
-```bash
+```
 $ rake
 No examples found.
 Finished in 0.00008 seconds
