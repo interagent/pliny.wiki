@@ -11,7 +11,7 @@
 - [[Logging]]
 - [[Models]]
 - [[Mediators]]
-- [[Serializers]]
+- [[Serialization]]
 
 **Extending**
 
