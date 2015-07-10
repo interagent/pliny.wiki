@@ -23,6 +23,6 @@ action=login user=john@malkovich.com
 
 Further reading:
 
-- [Log as Data presentation](https://www.youtube.com/watch?v=rpmc-wHFUBs)
+- [Log as Data (video)](https://www.youtube.com/watch?v=rpmc-wHFUBs)
 - [Logs Are Streams, Not Files](http://adam.herokuapp.com/past/2011/4/1/logs_are_streams_not_files/)
 - [Logfmt](https://brandur.org/logfmt)
