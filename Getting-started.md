@@ -1,7 +1,7 @@
 Before using Pliny you'll need to be familiar (and have available):
 
-- Postgres with the uuid-ossp module
-- Foreman, to declare processes with [Procfile](https://devcenter.heroku.com/articles/procfile)
+- Postgres with the uuid-ossp module. Most installers will have this covered, you can confirm it's available by running `CREATE EXTENSION "uuid-ossp";`
+- [Foreman](https://github.com/ddollar/foreman), to declare processes with [Procfile](https://devcenter.heroku.com/articles/procfile)
 - Ruby, Rubygems, Sinatra
 
 Pliny is distributed as a gem. Install it like:
@@ -10,7 +10,8 @@ Pliny is distributed as a gem. Install it like:
 $ gem install pliny
 ```
 
-Next: [[Getting started]]
+Then initialize your new app:
+
 ```bash
 $ pliny-new myapi
 ```
