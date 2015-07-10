@@ -31,3 +31,9 @@ No examples found.
 Finished in 0.00008 seconds
 0 examples, 0 failures
 ```
+
+And use Foreman to boot your app server:
+
+```
+$ foreman start
+```
