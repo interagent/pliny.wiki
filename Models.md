@@ -4,7 +4,7 @@ You should try keep models lean. Think of them as pure data objects: every singl
 
 To get a new model:
 
-```bash
+```
 $ pliny-generate model todo
 created model file ./lib/models/todo.rb
 created migration ./db/migrate/1408995997_create_todos.rb
