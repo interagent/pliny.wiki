@@ -1,4 +1,4 @@
-Several companies and projects adopt the `bin/setup` standard to help developers onboard and ready to work faster. The idea is to do wrap everything someone needs to start developing your app in a single script.
+Several open source projects (and companies) adopt the `bin/setup` standard to help developers onboard and ready to work faster. It's a single script that does everything needed to run the app and enable development on it.
 
 In Pliny this means:
 
