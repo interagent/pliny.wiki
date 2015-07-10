@@ -8,6 +8,18 @@ This might read odd for new Pliny developers, but this is just a standard line o
 
 It's also worth noticing Pliny apps are configured to log to `stdout` instead of a file, which we believe provides for a better experience both in development and production.
 
+You can log from anywhere in your app using `Pliny.log`:
+
+```ruby
+Pliny.log(action: 'login', user: current_user.email)
+```
+
+Which in logfmt results in:
+
+```
+action=login user=john@malkovich.com
+```
+
 
 Further reading:
 
