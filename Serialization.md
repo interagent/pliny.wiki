@@ -13,7 +13,7 @@ end
 
 If you find yourself needing to serialize the same object again, or sharing helpers to serialize the same attributes, Serializers are the way to go. Create a new one:
 
-```bash
+```
 $ pliny-generate serializer todo
 ```
 
