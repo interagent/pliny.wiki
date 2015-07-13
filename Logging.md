@@ -8,6 +8,8 @@ This might read odd for new Pliny developers, but this is just a standard line o
 
 It's also worth noticing Pliny apps are configured to log to `stdout` instead of a file, which we believe provides for a better experience both in development and production.
 
+## Usage
+
 You can log from anywhere in your app using `Pliny.log`:
 
 ```ruby
@@ -20,8 +22,50 @@ Which in logfmt results in:
 action=login user=john@malkovich.com
 ```
 
+### Default log attributes
 
-Further reading:
+If you want a default key/pair added to every log from your app, `config/initializers/logging.rb`:
+
+```ruby
+Pliny.default_context = { app: "my-api-app" }
+```
+
+Alternatively you can add a standard key/pair only inside a block:
+
+```ruby
+Pliny.context(action: "create-user") do
+  Pliny.log(step: "create-api-key")
+end
+```
+
+And finally, if you want to add a key/pair only to logs for the same request, use the context in the [[RequestStore]]:
+
+```ruby
+Pliny::RequestStore.store[:log_context] = { current_user: current_user.email }
+```
+
+Now every time you call `Pliny.log` on that request, it will have `current_user` set.
+
+
+### Logging elapsed time
+
+The log helper also takes a block to automatically log its duration, in seconds:
+
+```ruby
+Pliny.log(action: 'login') do
+  log_user_in
+end
+```
+
+Resulting in:
+
+```
+action=login at=start
+action=login at=finish elapsed=0.001
+```
+
+
+## Further reading
 
 - [Log as Data (video)](https://www.youtube.com/watch?v=rpmc-wHFUBs)
 - [Logs Are Streams, Not Files](http://adam.herokuapp.com/past/2011/4/1/logs_are_streams_not_files/)
