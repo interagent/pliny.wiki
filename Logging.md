@@ -41,7 +41,7 @@ end
 And finally, if you want to add a key/pair only to logs for the same request, use the context in the [[RequestStore]]:
 
 ```ruby
-Pliny::RequestStore.store[:log_context] = { current_user: current_user.email }
+Pliny::RequestStore.store[:log_context] = { user: current_user.email }
 ```
 
 Now every time you call `Pliny.log` on that request, it will have `current_user` set.
