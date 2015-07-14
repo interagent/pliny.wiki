@@ -13,3 +13,4 @@ Further reading:
 - [bin/setup on Thoughtbot](https://robots.thoughtbot.com/bin-setup)
 - [bin/setup lands in Rails](https://github.com/rails/rails/pull/15189)
 - [Unsucking Your Team's Development Environment](http://zachholman.com/talk/unsucking-your-teams-development-environment/)
+- [Scripts to rule them all](http://githubengineering.com/scripts-to-rule-them-all/)
