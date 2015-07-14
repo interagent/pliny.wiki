@@ -64,6 +64,7 @@ action=login at=start
 action=login at=finish elapsed=0.001
 ```
 
+Notice it logs twice so you can easily tell what happened inside a block by looking at the logs alone.
 
 ## Further reading
 
