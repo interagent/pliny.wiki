@@ -13,6 +13,7 @@ module Config
   extend Pliny::CastingConfigHelpers
 
   mandatory :redis_url, string
+end
 ```
 
 Now use this interface instead of going to `ENV` directly:
