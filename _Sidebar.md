@@ -8,6 +8,7 @@
 **Diving in**
 
 - [[bin/setup]]
+- [[Config]]
 - [[CORS]]
 - [[Logging]]
 - [[Models]]
