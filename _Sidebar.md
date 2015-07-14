@@ -17,6 +17,7 @@
 - [[Migrations]]
 - [[Request IDs]]
 - [[RequestStore]]
+- [[Schema]]
 - [[Serialization]]
 
 **Extending**
