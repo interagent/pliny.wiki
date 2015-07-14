@@ -14,6 +14,7 @@
 - [[Logging]]
 - [[Models]]
 - [[Mediators]]
+- [[Migrations]]
 - [[Request IDs]]
 - [[RequestStore]]
 - [[Serialization]]
