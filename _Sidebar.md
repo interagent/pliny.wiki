@@ -4,6 +4,7 @@
 
 - [[Why Pliny?]]
 - [[Getting started]]
+- [[Writing your first app]]
 
 **Diving in**
 
