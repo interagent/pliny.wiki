@@ -10,7 +10,7 @@
 - [[bin/setup]]
 - [[Config]]
 - [[CORS]]
-- [[Exceptions]]
+- [[Error Handling]]
 - [[Logging]]
 - [[Models]]
 - [[Mediators]]
