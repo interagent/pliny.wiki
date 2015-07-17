@@ -20,7 +20,7 @@
 - [[RequestStore]]
 - [[Schema]]
 - [[Serialization]]
-- [[Tests]]
+- [[Testing]]
 - [[Updating]]
 
 **Extending**
