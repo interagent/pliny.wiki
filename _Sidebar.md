@@ -23,8 +23,9 @@
 - [[Testing]]
 - [[Updating]]
 
-**Extending**
+**Guides**
 
+- [[Authentication]]
 - [[Background workers]]
 - [[Caching]]
 - [[Scheduled tasks]]
