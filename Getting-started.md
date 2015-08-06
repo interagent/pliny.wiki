@@ -37,3 +37,5 @@ And use Foreman to boot your app server:
 ```
 $ foreman start
 ```
+
+Next: [[Writing your first app]].
