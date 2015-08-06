@@ -7,4 +7,4 @@ But this is a problem only for apps relying on cookies for authentication. Since
 Further reading:
 
 - [CORS middleware in Pliny](https://github.com/interagent/pliny/blob/master/lib/pliny/middleware/cors.rb)
-- [Wikipedia](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
+- [CORS on Wikipedia](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
