@@ -10,3 +10,22 @@ created model file ./lib/models/todo.rb
 created migration ./db/migrate/1408995997_create_todos.rb
 created test ./spec/models/todo_spec.rb
 ```
+
+Then edit the migration to add any additional fields you might need beyond the id and timestamps:
+
+```ruby
+Sequel.migration do
+  change do
+    create_table(:todos) do
+      uuid         :id, default: Sequel.function(:uuid_generate_v4), primary_key: true
+      timestamptz  :created_at, default: Sequel.function(:now), null: false
+      timestamptz  :updated_at, default: Sequel.function(:now), null: false
+    end
+  end
+end
+```
+
+Further reading:
+
+- [Sequel model associations](http://sequel.jeremyevans.net/rdoc/files/doc/association_basics_rdoc.html)
+- [Sequel model instance methods](http://sequel.jeremyevans.net/rdoc/classes/Sequel/Model/InstanceMethods.html)
