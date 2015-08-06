@@ -3,8 +3,8 @@ Since Pliny defines some of the files in your app, simply bumping the gem versio
 Use `pliny-update` instead:
 
 ```
-$ gem install pliny # get the latest version
-$ pliny-update      # updates the app in the current folder
+$ gem install pliny  # get the latest version
+$ pliny-update       # updates the app in the current folder
 ```
 
 The updater will apply all the changes in the template app to the current working directory. You can then use git to see what are these changes, and commit then.
