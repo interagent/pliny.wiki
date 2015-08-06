@@ -1,12 +1,12 @@
 Lets write a todo API in Pliny, because Ruby developers don't have enough of them!
 
-Assuming you went through the [[Getting started]] guide and have Pliny setup, the first step is to initialize a new app:
+Assuming you went through the [[Getting started]] guide and have Pliny setup, the first step is to create a new app:
 
 ```
 $ pliny-new todo-api
 ```
 
-This initializes a new Pliny app containing all the base files we need to build a Todo app on top. Lets start by initializing the app:
+This initializes a Pliny template containing all the base files we need to build our Todo app on top. Lets start by initializing the app:
 
 ```
 $ cd todo-api
