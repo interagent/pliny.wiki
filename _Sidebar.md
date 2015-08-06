@@ -11,6 +11,7 @@
 - [[bin/setup]]
 - [[Config]]
 - [[CORS]]
+- [[Endpoints]]
 - [[Error Handling]]
 - [[Logging]]
 - [[Models]]
