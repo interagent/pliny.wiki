@@ -14,3 +14,16 @@ $ bin/setup
 ```
 
 This single script will install dependencies, create a database, setup the environment, [[and more|bin/setup]].
+
+At the heart of every API there are resources that users can manipulate. For this example we're going to offer a "todos" resources that users can create and flag as completed. Lets ask Pliny to give us a basic foundation for it:
+
+```
+$ pliny-generate endpoint todo
+created endpoint file ./lib/endpoints/todos.rb
+add the following to lib/routes.rb:
+  mount Endpoints::Todos
+created test ./spec/endpoints/todos_spec.rb
+created test ./spec/acceptance/todos_spec.rb
+```
+
+... to be continued
