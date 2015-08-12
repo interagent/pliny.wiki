@@ -28,3 +28,4 @@ end
 Further reading:
 
 - [Intro to Sinatra](http://www.sinatrarb.com/intro.html): how to define routes, helpers, filters and more
+- [Sinatra Namespace](http://www.sinatrarb.com/contrib/namespace.html)
