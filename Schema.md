@@ -1,4 +1,4 @@
-Pliny allows you to define a schema for your API, which can be used to validate requests and responses, aid tests, and even client generation.
+Pliny allows you to define a schema for your API, which can be used to validate requests and responses, aid tests, and even generate API clients in different languages.
 
 Further reading:
 
