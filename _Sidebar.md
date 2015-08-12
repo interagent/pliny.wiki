@@ -5,6 +5,7 @@
 - [[Why Pliny?]]
 - [[Getting started]]
 - [[Writing your first app]]
+- [[Pliny for Rails developers]]
 
 **Diving in**
 
