@@ -44,4 +44,5 @@ foreman start clock
 
 ## Further reading
 
+- [Clockwork](https://github.com/tomykaira/clockwork)
 - [Rethinking Cron](http://adam.herokuapp.com/past/2010/4/13/rethinking_cron/)
