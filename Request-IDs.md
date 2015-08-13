@@ -14,16 +14,18 @@ end
 They are also rendered to users via the `Request-Id` response header so you can quickly trace responses down:
 
 ```
-$ curl -v http://localhost:5000
-
-...
-
-< HTTP/1.1 200 OK
-< Content-Type: text/html;charset=utf-8
+$ curl -v http://localhost:5000 | grep Request-Id
 < Request-Id: 095dbcd5-a4de-4d2e-a609-fdbe72ca7c01
-
-...
 ```
+
+Pliny also takes request ids supplied by clients, which is crucial to trace workflows in a distributed environment:
+
+```
+$ curl -v -H "Request-Id: d1359391-ecf0-4510-b96d-18edb88c1a31" http://localhost:5000 | grep Request-Id
+< Request-Id: d1359391-ecf0-4510-b96d-18edb88c1a31
+```
+
+Supply request ids to all API requests that you make to facilitate debugging.
 
 Further reading:
 
