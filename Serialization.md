@@ -11,7 +11,9 @@ post do
 end
 ```
 
-If you find yourself needing to serialize the same object again, or sharing helpers to serialize the same attributes, Serializers are the way to go. Create a new one:
+If you find yourself needing to serialize the same object in another file, or sharing helpers to serialize the same attributes, Serializer classes are the way to go.
+
+To create a new one:
 
 ```
 $ pliny-generate serializer todo
