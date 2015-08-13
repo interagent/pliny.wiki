@@ -1,6 +1,4 @@
-This guide aims to help developers familiar to Rails get up to speed in Pliny.
-
-The biggest difference to keep in mind is that Pliny only serves JSON APIs; we recommend using a Javascript framework like Ember for the front-end.
+The biggest difference for developers coming from Rails to keep in mind is that Pliny is for APIs only, and as such it won't help with forms, views, sessions, etc. Our approach to these is to rely on a Javascript framework like Ember.
 
 When it comes to the back-end, Pliny incorporates a lot of the patterns that came with Rails – with a few differences:
 
