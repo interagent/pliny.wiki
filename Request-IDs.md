@@ -1,6 +1,6 @@
 Request IDs are a unique identifier associated with every single request your Pliny API receives.
 
-You don't need to do anything to setup or enable Request IDs in your app;  they are simply appended to everything logged within that request thanks to [[log contexts|Logging]], and are available in the Rack environment in case you need the identifier in your app logic (eg: to audit):
+You don't need to do anything to setup or enable Request IDs in your app;  they are simply appended to everything logged within that request thanks to [[log contexts|Logging]], and available in the Rack environment in case you want to use it (eg: to audit):
 
 ```ruby
 post '/users' do
