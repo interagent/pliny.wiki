@@ -21,7 +21,8 @@ $ curl -v http://localhost:5000 | grep Request-Id
 Pliny also takes request ids supplied by clients, which is crucial to trace workflows in a distributed environment:
 
 ```
-$ curl -v -H "Request-Id: d1359391-ecf0-4510-b96d-18edb88c1a31" http://localhost:5000 | grep Request-Id
+$ curl -v -H "Request-Id: d1359391-ecf0-4510-b96d-18edb88c1a31" \
+  http://localhost:5000 | grep Request-Id
 < Request-Id: d1359391-ecf0-4510-b96d-18edb88c1a31
 ```
 
