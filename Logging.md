@@ -1,4 +1,4 @@
-Pliny logs basic information from your app automatically, and offers helpers so you get the most out of logging in your app.
+Pliny logs basic information from your app automatically, and offers helpers so you get the most out of logging.
 
 You can see what is logged by Pliny by booting your app and making a request to it. The output in your server process should look similar to this:
 
