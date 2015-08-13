@@ -18,6 +18,7 @@
 - [[Models]]
 - [[Mediators]]
 - [[Migrations]]
+- [[Rake Tasks]]
 - [[Request IDs]]
 - [[RequestStore]]
 - [[Schema]]
