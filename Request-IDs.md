@@ -14,7 +14,8 @@ end
 They are also rendered to users via the `Request-Id` response header so you can quickly trace responses down:
 
 ```
-$ curl -v http://localhost:5000 | grep Request-Id
+$ curl -v http://localhost:5000
+...
 < Request-Id: 095dbcd5-a4de-4d2e-a609-fdbe72ca7c01
 ```
 
@@ -22,7 +23,8 @@ Pliny also takes request ids supplied by clients, which is crucial to trace work
 
 ```
 $ curl -v -H "Request-Id: d1359391-ecf0-4510-b96d-18edb88c1a31" \
-  http://localhost:5000 | grep Request-Id
+  http://localhost:5000
+...
 < Request-Id: d1359391-ecf0-4510-b96d-18edb88c1a31
 ```
 
