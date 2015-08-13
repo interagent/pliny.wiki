@@ -17,8 +17,8 @@ Define new tasks `lib/tasks`. For instance, `lib/tasks/cache.rake`:
 
 ```ruby
 namespace :cache do
-  desc "Expire all keys in the cache"
-  task :expire do
+  desc "Clear all cached data"
+  task :flush do
     # ...
   end
 end
