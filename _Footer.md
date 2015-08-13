@@ -1,1 +1,1 @@
-[[Home]] | [Repo Readme](https://github.com/interagent/pliny#pliny) | [Mailing List](https://groups.google.com/forum/#!forum/pliny-talk)
+[[Home]] | [Code Readme](https://github.com/interagent/pliny#pliny) | [Mailing List](https://groups.google.com/forum/#!forum/pliny-talk)
