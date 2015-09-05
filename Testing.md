@@ -21,11 +21,11 @@ $ rake
 You can then use the `rspec` binary to run a single test suite:
 
 ```
-$ rspec spec/acceptance/artists_spec.js
+$ rspec spec/acceptance/artists_spec.rb
 ```
 
 Or even a single test case:
 
 ```
-$ rspec spec/acceptance/artists_spec.js:16 # run only test defined around this line
+$ rspec spec/acceptance/artists_spec.rb:16 # run only test defined around this line
 ```
