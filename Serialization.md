@@ -45,7 +45,7 @@ post do
 end
 
 def serializer
-  Serializers::TodoSerializer.new
+  Serializers::TodoSerializer.new(:default)
 end
 ```
 
