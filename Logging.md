@@ -24,7 +24,7 @@ action=login user=john@malkovich.com
 
 ### Default log attributes
 
-To add a key/pair to every log coming from your app, define it under `config/initializers/logging.rb`:
+To add a key/pair to every log coming from your app, define it under `config/initializers/log.rb`:
 
 ```ruby
 Pliny.default_context = { app: "my-api-app" }
