@@ -1,3 +1,3 @@
 See also:
 
-- https://github.com/gudmundur/pliny-sidekiq
+- https://github.com/heroku/pliny-sidekiq
