@@ -9,7 +9,7 @@ When it comes to the back-end, Pliny incorporates a lot of the patterns that cam
 
 Pliny also adds a few concepts that might be new to Rails developers:
 
-- [[Mediators]]: Simple classes used to to keep endpoints and models lean.
+- [[Mediators]]: Simple classes used to keep endpoints and models lean.
 - [[Config]]: Helpers to do env-based configuration as opposed to `database.yml` and others.
 - [[RequestStore]]: Helper to share important request data across models, endpoints and mediators.
 
